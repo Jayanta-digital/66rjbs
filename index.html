@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radhakuchi JB School - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="placeholder-logo.png" alt="School Logo" class="logo-img">
+                <span class="school-name">Radhakuchi JB School</span>
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="staff.html" class="nav-link">Staff</a></li>
+                <li><a href="accreditation.html" class="nav-link">Accreditation</a></li>
+                <li><a href="results.html" class="nav-link">Results</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Banner Section -->
+    <section class="banner">
+        <div class="banner-content">
+            <img src="placeholder-logo.png" alt="School Logo" class="banner-logo">
+            <h1>Welcome to Radhakuchi JB School</h1>
+            <p class="banner-subtitle">Nurturing Young Minds Since 1985</p>
+        </div>
+    </section>
+
+    <!-- Image Slider -->
+    <section class="slider-section">
+        <div class="slider-container">
+            <div class="slide active">
+                <img src="placeholder-building.jpg" alt="School Building">
+                <div class="slide-caption">Our Beautiful Campus</div>
+            </div>
+            <div class="slide">
+                <img src="placeholder-classroom.jpg" alt="Classroom">
+                <div class="slide-caption">Modern Classrooms</div>
+            </div>
+            <div class="slide">
+                <img src="placeholder-playground.jpg" alt="Playground">
+                <div class="slide-caption">Spacious Playground</div>
+            </div>
+            <div class="slide">
+                <img src="placeholder-library.jpg" alt="Library">
+                <div class="slide-caption">Well-Equipped Library</div>
+            </div>
+            <div class="slide">
+                <img src="placeholder-students.jpg" alt="Students">
+                <div class="slide-caption">Happy Students</div>
+            </div>
+            
+            <button class="slider-btn prev" onclick="changeSlide(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-btn next" onclick="changeSlide(1)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            
+            <div class="slider-dots"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Our School</h2>
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="placeholder-school.jpg" alt="School Front View">
+                </div>
+                <div class="about-content">
+                    <h3>Excellence in Education</h3>
+                    <p>
+                        Radhakuchi JB School has been a beacon of quality education in the region since 1985.
+                        We are committed to providing holistic education that nurtures not just academic excellence
+                        but also character development, sports, and cultural activities.
+                    </p>
+                    <p>
+                        Our dedicated faculty, modern infrastructure, and student-centric approach have made us
+                        one of the most trusted educational institutions in the area. We believe in creating
+                        future-ready citizens who are equipped with knowledge, skills, and values.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">500</div>
+                            <div class="stat-label">Students</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">25</div>
+                            <div class="stat-label">Teachers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">38</div>
+                            <div class="stat-label">Years</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">95</div>
+                            <div class="stat-label">% Success</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principal's Desk -->
+    <section class="desk-section">
+        <div class="container">
+            <h2 class="section-title">From the Principal's Desk</h2>
+            <div class="desk-grid">
+                <div class="desk-image">
+                    <img src="placeholder-principal.jpg" alt="Principal">
+                </div>
+                <div class="desk-content">
+                    <div class="desk-name">Dr. Ramesh Kumar Sharma</div>
+                    <div class="desk-position">Principal</div>
+                    <div class="desk-message">
+                        <p>
+                            Dear Students, Parents, and Well-wishers,
+                        </p>
+                        <p>
+                            It gives me immense pleasure to welcome you to Radhakuchi JB School. Our school
+                            stands as a testament to quality education and holistic development. We believe that
+                            education is not just about textbooks and examinations, but about shaping character,
+                            building confidence, and nurturing talents.
+                        </p>
+                        <p>
+                            Our dedicated team of teachers works tirelessly to ensure that every student receives
+                            personalized attention and guidance. We are committed to creating an environment where
+                            students can explore, learn, and grow into responsible citizens of tomorrow.
+                        </p>
+                        <p>
+                            I invite you to explore our website and learn more about our programs, achievements,
+                            and the vibrant community that makes Radhakuchi JB School special.
+                        </p>
+                        <p><strong>- Dr. Ramesh Kumar Sharma</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Photo Gallery</h2>
+            <div class="gallery-slider">
+                <div class="gallery-track" id="imageGallery">
+                    <div class="gallery-item">
+                        <img src="placeholder-gallery1.jpg" alt="School Event 1">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="placeholder-gallery2.jpg" alt="School Event 2">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="placeholder-gallery3.jpg" alt="School Event 3">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="placeholder-gallery4.jpg" alt="School Event 4">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="placeholder-gallery5.jpg" alt="School Event 5">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="placeholder-gallery6.jpg" alt="School Event 6">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Gallery -->
+    <section class="achievements-section">
+        <div class="container">
+            <h2 class="section-title">Our Achievements</h2>
+            <div class="gallery-slider">
+                <div class="gallery-track" id="achievementGallery">
+                    <div class="achievement-item">
+                        <img src="placeholder-achievement1.jpg" alt="Achievement 1">
+                    </div>
+                    <div class="achievement-item">
+                        <img src="placeholder-achievement2.jpg" alt="Achievement 2">
+                    </div>
+                    <div class="achievement-item">
+                        <img src="placeholder-achievement3.jpg" alt="Achievement 3">
+                    </div>
+                    <div class="achievement-item">
+                        <img src="placeholder-achievement4.jpg" alt="Achievement 4">
+                    </div>
+                    <div class="achievement-item">
+                        <img src="placeholder-achievement5.jpg" alt="Achievement 5">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notice Board -->
+    <section class="notice-section">
+        <div class="container">
+            <h2 class="section-title">Notice Board</h2>
+            <div class="notice-container" id="noticeContainer">
+                <div class="notice-item">
+                    <div class="notice-date">15 Feb 2024</div>
+                    <div class="notice-title">Annual Examination Schedule</div>
+                    <div class="notice-desc">Final examination schedule for all classes has been released.</div>
+                    <a href="#" class="notice-link" target="_blank">
+                        <i class="fas fa-file-pdf"></i> View PDF
+                    </a>
+                </div>
+                <div class="notice-item">
+                    <div class="notice-date">10 Feb 2024</div>
+                    <div class="notice-title">Parent-Teacher Meeting</div>
+                    <div class="notice-desc">PTM scheduled for 20th February. All parents requested to attend.</div>
+                    <a href="#" class="notice-link" target="_blank">
+                        <i class="fas fa-file-pdf"></i> View PDF
+                    </a>
+                </div>
+                <div class="notice-item">
+                    <div class="notice-date">05 Feb 2024</div>
+                    <div class="notice-title">Sports Day Announcement</div>
+                    <div class="notice-desc">Annual Sports Day will be held on 25th February 2024.</div>
+                    <a href="#" class="notice-link" target="_blank">
+                        <i class="fas fa-file-pdf"></i> View PDF
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Important Links -->
+    <section class="links-section">
+        <div class="container">
+            <h2 class="section-title">Important Links</h2>
+            <div class="links-grid">
+                <a href="https://assam.gov.in/" target="_blank" class="link-card">
+                    <img src="placeholder-assam.png" alt="Assam Government">
+                    <h3>Assam Government</h3>
+                </a>
+                <a href="https://education.assam.gov.in/" target="_blank" class="link-card">
+                    <img src="placeholder-education.png" alt="Education Department">
+                    <h3>Education Department</h3>
+                </a>
+                <a href="https://sebaonline.org/" target="_blank" class="link-card">
+                    <img src="placeholder-seba.png" alt="SEBA">
+                    <h3>SEBA</h3>
+                </a>
+                <a href="https://diksha.gov.in/" target="_blank" class="link-card">
+                    <img src="placeholder-diksha.png" alt="DIKSHA">
+                    <h3>DIKSHA Portal</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Radhakuchi JB School</h4>
+                    <p>Excellence in Education Since 1985</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="staff.html">Staff</a></li>
+                        <li><a href="accreditation.html">Accreditation</a></li>
+                        <li><a href="results.html">Results</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Radhakuchi, Barpeta, Assam</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> info@radhakuchischool.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Radhakuchi JB School. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
